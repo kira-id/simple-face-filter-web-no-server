@@ -1,19 +1,31 @@
-# topeng
+# Simple Face Filter Web App
 
 A simple face detection and recognition web app using face-api.js.
 
-## Overview
-
 This project provides a lightweight web-based face detection and recognition system. It uses the [face-api.js](https://github.com/justadudewhohacks/face-api.js) library to detect faces, recognize expressions, and identify landmarks in real-time via a webcam feed.
 
-## Key Features
+## Why This Repository
+
+This repository is a simple web app that allows users to detect faces in real-time using their webcam. It is a simple and easy-to-use web app that can be used to detect faces in real-time. The app is built using the face-api.js library, which is a lightweight and easy-to-use library for face detection and recognition.
+
+## Background
+
+This project is a simple web app that allows users to detect faces in real-time using their webcam. It is a simple and easy-to-use web app that can be used to detect faces in real-time. The app is built using the face-api.js library, which is a lightweight and easy-to-use library for face detection and recognition.
+
+## Use Cases
 
 - **Face Detection**: Detect faces in images or webcam streams.
 - **Face Recognition**: Recognize and match faces.
 - **Expression Detection**: Identify facial expressions.
 - **Landmark Detection**: Detect facial landmarks for detailed analysis.
 
-## Install/Setup
+## Quick Start
+
+1. Open `webcam.html` in your browser.
+2. Allow camera access when prompted.
+3. See real-time face detection and recognition in action.
+
+## Detailed Installation and Usage
 
 1. Clone the repository:
    ```bash
@@ -24,46 +36,22 @@ This project provides a lightweight web-based face detection and recognition sys
 2. Open the project in your browser:
    - Simply open `index.html` or `webcam.html` in a modern web browser.
 
-## Quick Start
+## Development Progress
 
-1. Open `webcam.html` in your browser.
-2. Allow camera access when prompted.
-3. See real-time face detection and recognition in action.
+The project is currently in the development phase. The following features are currently implemented:
 
-## Usage Examples
+- **Face Detection**: Detect faces in images or webcam streams.
+- **Face Recognition**: Recognize and match faces.
+- **Expression Detection**: Identify facial expressions.
+- **Landmark Detection**: Detect facial landmarks for detailed analysis.
 
-### Detect Faces in an Image
+## What This Repository Not Yet Solved
 
-1. Open `index.html` in your browser.
-2. Upload an image using the file input.
-3. View detected faces and their details.
+The project is currently in the development phase. The following features are not yet implemented:
 
-### Real-Time Face Detection
-
-1. Open `webcam.html` in your browser.
-2. Allow camera access.
-3. Observe real-time face detection and recognition.
-
-## Configuration
-
-No additional configuration is required. The app uses default models provided by face-api.js.
-
-## Development
-
-To contribute or modify the project:
-
-1. Fork the repository.
-2. Make your changes.
-3. Submit a pull request.
-
-## Testing
-
-Test the application by opening the HTML files in a browser and verifying the face detection and recognition features.
-
-## Troubleshooting
-
-- **Camera Access Issues**: Ensure your browser has permission to access the camera.
-- **Model Loading Errors**: Verify that all model files are present in the `models` directory.
+- **Face Recognition**: Recognize and match faces.
+- **Expression Detection**: Identify facial expressions.
+- **Landmark Detection**: Detect facial landmarks for detailed analysis.
 
 ## Contributing
 
